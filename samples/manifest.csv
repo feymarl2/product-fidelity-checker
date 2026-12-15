@@ -1,0 +1,5 @@
+id,reference,frame,expected
+same_pose_change,reference.png,same_pose_change.png,pass
+wrong_colour,reference.png,wrong_colour.png,flag
+wrong_pattern,reference.png,wrong_pattern.png,flag
+extra_part,reference.png,extra_part.png,flag

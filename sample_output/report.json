@@ -1,0 +1,113 @@
+{
+  "threshold": 70.0,
+  "pairs": [
+    {
+      "id": "same_pose_change",
+      "score": 88.5,
+      "sub_scores": {
+        "dominant_colour": 94.4,
+        "pattern_texture": 85.8,
+        "shape_proportion": 85.2
+      },
+      "verdict": "pass",
+      "threshold": 70.0,
+      "notes": [
+        "no significant divergence detected"
+      ],
+      "reference_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "frame_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "diff_image": "diffs/same_pose_change_diff.png",
+      "expected": "pass",
+      "correct": true
+    },
+    {
+      "id": "wrong_colour",
+      "score": 48.9,
+      "sub_scores": {
+        "dominant_colour": 12.9,
+        "pattern_texture": 97.2,
+        "shape_proportion": 100.0
+      },
+      "verdict": "flag",
+      "threshold": 70.0,
+      "notes": [
+        "dominant colour shifted blue -> red (Lab deltaE 112)"
+      ],
+      "reference_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "frame_dominant_colour": [
+        208,
+        48,
+        48
+      ],
+      "diff_image": "diffs/wrong_colour_diff.png",
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "wrong_pattern",
+      "score": 64.0,
+      "sub_scores": {
+        "dominant_colour": 95.0,
+        "pattern_texture": 55.2,
+        "shape_proportion": 100.0
+      },
+      "verdict": "flag",
+      "threshold": 70.0,
+      "notes": [
+        "pattern/texture differs (stripes, dots, logo or print do not match the reference)"
+      ],
+      "reference_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "frame_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "diff_image": "diffs/wrong_pattern_diff.png",
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "extra_part",
+      "score": 64.0,
+      "sub_scores": {
+        "dominant_colour": 97.1,
+        "pattern_texture": 84.1,
+        "shape_proportion": 59.9
+      },
+      "verdict": "flag",
+      "threshold": 70.0,
+      "notes": [
+        "extra part suspected: frame outline has new protrusions the reference does not"
+      ],
+      "reference_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "frame_dominant_colour": [
+        48,
+        80,
+        208
+      ],
+      "diff_image": "diffs/extra_part_diff.png",
+      "expected": "flag",
+      "correct": true
+    }
+  ]
+}

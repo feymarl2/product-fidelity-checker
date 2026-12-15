@@ -1,0 +1,10 @@
+Product fidelity report (threshold 70)
+
+same_pose_change: PASS score=88 colour=94 pattern=86 shape=85
+    - no significant divergence detected
+wrong_colour: FLAG score=49 colour=13 pattern=97 shape=100
+    - dominant colour shifted blue -> red (Lab deltaE 112)
+wrong_pattern: FLAG score=64 colour=95 pattern=55 shape=100
+    - pattern/texture differs (stripes, dots, logo or print do not match the reference)
+extra_part: FLAG score=64 colour=97 pattern=84 shape=60
+    - extra part suspected: frame outline has new protrusions the reference does not
